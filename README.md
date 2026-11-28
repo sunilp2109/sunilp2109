@@ -19,13 +19,6 @@
 
 ## ✦ About Me
 
-```text
-> Cybersecurity enthusiast
-> UI/UX designer
-> Ethical hacking & CTF learner
-> Interested in secure and intuitive digital experiences
-```
-
 I'm a Cybersecurity student passionate about penetration testing, ethical hacking, and building secure, user-focused applications.
 
 I enjoy exploring vulnerabilities, solving CTF challenges, designing intuitive interfaces, and turning ideas into meaningful digital experiences.
