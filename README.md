@@ -134,7 +134,7 @@ KCG College of Technology, Chennai
 
 <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:2E1065,50:8B5CF6,100:2E1065&amp;height=5" width="100%" height="3" alt="">
 
-## 🌐 Let's Connect
+##  Let's Connect
 
 <p align="center">
   <a href="https://sunilp2109.vercel.app/">Portfolio</a> •
