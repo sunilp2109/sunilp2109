@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Cybersecurity+Enthusiast;UI%2FUX+Designer;Ethical+Hacking+%26+CTF+Explorer;Building+Secure+%26+User-Focused+Experiences" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=16&amp;duration=3200&amp;pause=1700&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=32&amp;lines=Studying+web+and+network+security;Prototyping+role-based+interfaces" width="440" height="29" alt="Studying web and network security. Prototyping role-based interfaces." />
 </p>
 
 <p align="center">
